@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: marahmarah123/inscription-service
-  tag: "latest"
+  tag: "21"
   pullPolicy: Always
 
 service:
