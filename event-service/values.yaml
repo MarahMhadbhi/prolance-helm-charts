@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: marahmarah123/event-service
-  tag: "latest"
+  tag: "30"
   pullPolicy: Always
 
 service:
